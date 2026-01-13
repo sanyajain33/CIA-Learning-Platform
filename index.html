@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CIA Learning Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="progress-bar"></div>
+
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="brand">CIA<span>Learn</span></div>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#program">Program</a>
+      <a href="#journey">Journey</a>
+      <a href="#stories">Stories</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>
+        Build a <span>Global Career</span><br>
+        in Internal Auditing
+      </h1>
+      <p>
+        Learn, grow, and transform your future with a globally
+        recognized professional certification.
+      </p>
+      <button onclick="scrollToSection('about')">Start Your Journey</button>
+    </div>
+
+    <div class="hero-visual">
+      <div class="glass-card big">
+        <h3>170+ Countries</h3>
+        <p>Global Recognition</p>
+      </div>
+      <div class="glass-card small">
+        <h3>50%</h3>
+        <p>Career Growth</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section split">
+    <div class="split-text">
+      <h2>What is CIA?</h2>
+      <p>
+        The Certified Internal Auditor (CIA) is the world’s most respected
+        certification for internal audit professionals. It opens doors
+        to leadership roles, international careers, and high-impact work.
+      </p>
+    </div>
+    <div class="split-image">
+      <img src="hero.jpeg" alt="Learning">
+    </div>
+  </section>
+
+  <!-- PROGRAM -->
+  <section id="program" class="section soft">
+    <h2>Why Choose CIA Learn?</h2>
+
+    <img src="program.jpeg" class="section-image">
+
+    <div class="feature-row">
+      <div class="feature">Live Interactive Sessions</div>
+      <div class="feature">Real Case Studies</div>
+      <div class="feature">Mentor Guidance</div>
+      <div class="feature">Global Certification</div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" class="section creative-bg">
+    <h2>Your Learning Journey</h2>
+
+    <div class="journey-cards">
+      <div class="journey-card">
+        <h3>Phase 1</h3>
+        <p>Foundations & Concepts</p>
+      </div>
+      <div class="journey-card highlight">
+        <h3>Phase 2</h3>
+        <p>Real World Practice</p>
+      </div>
+      <div class="journey-card">
+        <h3>Phase 3</h3>
+        <p>Leadership & Strategy</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" class="section">
+    <h2>Real Stories. Real Growth.</h2>
+
+    <div class="story-box">
+      <p>
+        “This program changed my mindset, skills, and confidence.
+        I now work with international clients.”
+      </p>
+      <img src="team.jpeg" class="story-img">
+      <span>— Rahul, CIA Graduate</span>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section soft">
+    <h2>Let’s Talk</h2>
+
+    <form onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+      <textarea id="message" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <p id="formMsg"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 CIA Learn — Designed by Sanya.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
